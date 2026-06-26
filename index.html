@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All About Love</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+
+
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+
+  <div class="overlay">
+
+    <div id="landing">
+      <div id="landing-title">All About Love</div>
+      <div id="love-message"></div>
+      <button class="btn" id="begin-btn" type="button">Begin the Journey</button>
+    </div>
+
+    
+    <div id="music-select" class="hidden">
+      <div class="music-header">Choose Our Soundtrack</div>
+      <div class="music-sub">Pick a melody that will carry us through the night</div>
+      <div class="music-grid" id="music-grid"></div>
+      <button class="btn" id="start-quiz-btn" type="button" disabled>Continue to the Quiz</button>
+    </div>
+
+    <div id="quiz" class="hidden">
+      <div id="question-counter"></div>
+      <div id="question-text"></div>
+      <div class="options" id="options-container"></div>
+      <div id="response-text"></div>
+      <div class="quiz-buttons">
+        <button class="btn" id="next-btn" type="button" disabled>Choose an answer</button>
+      </div>
+    </div>
+
+    <div id="proposal" class="hidden">
+      <div id="proposal-icon">&#x2728;</div>
+      <div id="proposal-text"></div>
+      <div class="proposal-buttons">
+        <button class="btn proposal-yes" id="proposal-yes" type="button">Yes</button>
+        <button class="btn proposal-no" id="proposal-no" type="button">No</button>
+      </div>
+    </div>
+
+    <div id="celebration" class="hidden">
+      <div id="celebration-icon">&#x2764;&#xFE0F;</div>
+      <div id="celebration-text"></div>
+      <div id="celebration-sub"></div>
+    </div>
+
+    <div id="sad" class="hidden">
+      <div id="sad-icon">&#x1F31A;</div>
+      <div id="sad-text"></div>
+      <div id="sad-sub"></div>
+    </div>
+
+  </div>
+
+  <div id="hearts-container"></div>
+
+  <div id="rain-container"></div>
+
+  <div id="now-playing" class="hidden">
+    <span id="np-icon">&#x266B;</span>
+    <span id="np-text"></span>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
